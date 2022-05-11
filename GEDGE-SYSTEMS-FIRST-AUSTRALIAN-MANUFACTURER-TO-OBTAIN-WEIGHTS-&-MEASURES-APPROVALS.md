@@ -1,0 +1,1 @@
+[Gedge Systems](https://gedgesystems.com.au/) is the first manufacturer in Australia to obtain Weights & Measures approval for the use of our Digital Weight Indicator in ‘trade weighing. Gedge has the best and most durable industrial weighing equipment, load cells, and accessories that you can apply in weighing equipment. 
